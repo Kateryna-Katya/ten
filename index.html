@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        <?= $domainTitle ?> — IT-образование нового поколения
+    </title>
+<link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect x='20' y='20' width='60' height='60' rx='15' fill='%2300f5d4'/><circle cx='50' cy='50' r='15' fill='%230f1115'/></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Syne:wght@700;800&display=swap"
+        rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container header__container">
+            <a href="./#home" class="logo">
+                <span class="logo__icon"></span>
+                <span class="logo__text">
+                    <?= $domainTitle ?>
+                </span>
+            </a>
+
+            <nav class="nav" id="nav">
+                <ul class="nav__list">
+                    <li><a href="./#home" class="nav__link">Главная</a></li>
+                    <li><a href="./#courses" class="nav__link">Курсы</a></li>
+                    <li><a href="./#features" class="nav__link">Преимущества</a></li>
+                    <li><a href="./#reviews" class="nav__link">Отзывы</a></li>
+                    <li><a href="./#faq" class="nav__link">FAQ</a></li>
+                </ul>
+            </nav>
+
+            <div class="header__actions">
+                <a href="./#contact" class="btn btn--secondary">Связаться</a>
+                <button class="burger" id="burger" aria-label="Menu">
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+    <section class="hero" id="home">
+        <div class="container hero__container">
+            <div class="hero__content">
+                <div class="hero__badge" data-aos="fade-right">
+                    <span class="hero__badge-dot"></span>
+                    Платформа года в Европе
+                </div>
+    
+                <h1 class="hero__title" data-aos="fade-up" data-aos-delay="200">
+                    Технология <span class="text-gradient">нового поколения</span> для вашего будущего в IT
+                </h1>
+    
+                <p class="hero__text" data-aos="fade-up" data-aos-delay="400">
+                    Откройте новые возможности и постройте карьеру, которая работает на вас. Мы объединили лучшие
+                    AI-инструменты для реальных задач и экспертную поддержку на всех этапах.
+                </p>
+    
+                <div class="hero__actions" data-aos="fade-up" data-aos-delay="600">
+                    <a href="#contact" class="btn btn--primary">Начать сейчас</a>
+                    <a href="#courses" class="btn btn--outline">Узнать детали</a>
+                </div>
+            </div>
+    
+            <div class="hero__visual" data-aos="zoom-in-left" data-aos-delay="400">
+                <div class="hero__image-wrapper">
+                    <img src="/img/one.jpg" alt="IT Education" class="hero__image">
+                    <div class="hero__floating-card">
+                        <i data-lucide="zap" class="hero__card-icon"></i>
+                        <span>Быстрый старт за 2 недели</span>
+                    </div>
+                </div>
+                <div class="hero__circle hero__circle--1"></div>
+                <div class="hero__circle hero__circle--2"></div>
+            </div>
+        </div>
+    </section>
+    <section class="courses" id="courses">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Направления обучения</h2>
+                <p class="section-subtitle">Решения, которые меняют правила игры в вашей карьере</p>
+            </div>
+    
+            <div class="courses__grid">
+                <div class="course-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="course-card__visual plane">
+                       
+                    </div>
+                    <div class="course-card__content">
+                        <span class="course-card__tag">Development</span>
+                        <h3 class="course-card__title">Fullstack Developer</h3>
+                        <p class="course-card__text">Передовая цифровая инфраструктура и создание сложных систем с нуля.</p>
+                        <a href="#contact" class="course-card__link">Узнать детали <i data-lucide="arrow-right"></i></a>
+                    </div>
+                </div>
+    
+                <div class="course-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="course-card__visual plane">
+                       
+                    </div>
+                    <div class="course-card__content">
+                        <span class="course-card__tag">Data Science</span>
+                        <h3 class="course-card__title">AI & Data Engineer</h3>
+                        <p class="course-card__text">AI-инструменты для реальных задач: от анализа данных до нейросетей.</p>
+                        <a href="#contact" class="course-card__link">Узнать детали <i data-lucide="arrow-right"></i></a>
+                    </div>
+                </div>
+    
+                <div class="course-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="course-card__visual plane">
+                       
+                    </div>
+                    <div class="course-card__content">
+                        <span class="course-card__tag">Design</span>
+                        <h3 class="course-card__title">UI/UX Product Design</h3>
+                        <p class="course-card__text">Переосмыслите подход к развитию цифровых продуктов через визуальный
+                            опыт.</p>
+                        <a href="#contact" class="course-card__link">Узнать детали <i data-lucide="arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="canvas"></div>
+    </section>
+    
+    <section class="features" id="features">
+        <div class="container">
+            <div class="features__grid">
+                <div class="features__info" data-aos="fade-right">
+                    <h2 class="section-title">Почему
+                        <?= $domainTitle ?>?
+                    </h2>
+                    <p class="features__descr">Мы создали среду, где инновационная технология сочетается с практикой,
+                        применимой уже сегодня.</p>
+    
+                    <div class="features__stats">
+                        <div class="stat-item">
+                            <span class="stat-item__num">95%</span>
+                            <span class="stat-item__label">Трудоустройство</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-item__num">120+</span>
+                            <span class="stat-item__label">Партнеров в Англии</span>
+                        </div>
+                    </div>
+                </div>
+    
+                <div class="features__list">
+                    <div class="feature-item" data-aos="fade-up">
+                        <div class="feature-item__icon"><i data-lucide="cpu"></i></div>
+                        <div class="feature-item__content">
+                            <h4>Технологии нового поколения</h4>
+                            <p>Доступ к закрытым бета-тестам AI-платформ и передовому стеку разработки.</p>
+                        </div>
+                    </div>
+    
+                    <div class="feature-item" data-aos="fade-up" data-aos-delay="100">
+                        <div class="feature-item__icon"><i data-lucide="users"></i></div>
+                        <div class="feature-item__content">
+                            <h4>Экспертная поддержка</h4>
+                            <p>Менторы из топовых IT-хабов Лондона сопровождают вас на всех этапах.</p>
+                        </div>
+                    </div>
+    
+                    <div class="feature-item" data-aos="fade-up" data-aos-delay="200">
+                        <div class="feature-item__icon"><i data-lucide="briefcase"></i></div>
+                        <div class="feature-item__content">
+                            <h4>Стратегия роста</h4>
+                            <p>Методологии, доказавшие эффективность в реальных секторах экономики Великобритании.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Истории успеха</h2>
+                <p class="section-subtitle">Методологии, доказавшие эффективность в топовых IT-хабах</p>
+            </div>
+    
+            <div class="reviews__grid">
+                <div class="review-card" data-aos="fade-up">
+                    <div class="review-card__header">
+                        <div class="review-card__user">
+                            <img src="/img/two.jpg" alt="Student" class="review-card__avatar">
+                            <div>
+                                <h4 class="review-card__name">James Wilson</h4>
+                                <p class="review-card__role">Fullstack Developer, London</p>
+                            </div>
+                        </div>
+                        <div class="review-card__stars">
+                            <i data-lucide="star"></i><i data-lucide="star"></i><i data-lucide="star"></i><i
+                                data-lucide="star"></i><i data-lucide="star"></i>
+                        </div>
+                    </div>
+                    <p class="review-card__text">
+                        «
+                        <?= $domainTitle ?> — это действительно <strong>технология нового поколения</strong>. Я смог
+                        переосмыслить подход к развитию своих навыков и получить оффер в Сити уже через 3 месяца обучения.»
+                    </p>
+                </div>
+    
+                <div class="review-card review-card--featured" data-aos="fade-up" data-aos-delay="100">
+                    <div class="review-card__header">
+                        <div class="review-card__user">
+                            <img src="/img/three.jpg" alt="Student" class="review-card__avatar">
+                            <div>
+                                <h4 class="review-card__name">Anna Sterling</h4>
+                                <p class="review-card__role">UI/UX Designer, Manchester</p>
+                            </div>
+                        </div>
+                        <i data-lucide="quote" class="review-card__quote-icon"></i>
+                    </div>
+                    <p class="review-card__text">
+                        «Программа пассивного дохода и создания собственных продуктов, которую дают здесь, меняет правила
+                        игры. Экспертная поддержка на всех этапах помогла мне запустить свой первый SaaS-сервис.»
+                    </p>
+                </div>
+    
+                <div class="review-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="review-card__header">
+                        <div class="review-card__user">
+                            <img src="/img/four.jpg" alt="Student" class="review-card__avatar">
+                            <div>
+                                <h4 class="review-card__name">David Brown</h4>
+                                <p class="review-card__role">Data Analyst, Birmingham</p>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="review-card__text">
+                        «Решения, которые работают на вас — это не просто слоган. Курс по AI-инструментам позволил мне
+                        автоматизировать 70% рутины на текущей работе. Оценить перспективы проекта можно только начав
+                        обучение!»
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="faq" id="faq">
+        <div class="container faq__container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Часто задаваемые вопросы</h2>
+                <p class="section-subtitle">Детали на сайте, которые помогут вам решиться</p>
+            </div>
+    
+            <div class="faq__list">
+                <div class="faq__item" data-aos="fade-up" data-aos-delay="100">
+                    <button class="faq__question">
+                        Нужен ли опыт программирования для старта?
+                        <i data-lucide="chevron-down" class="faq__icon"></i>
+                    </button>
+                    <div class="faq__answer">
+                        <p>Наш пошаговый путь, понятный каждому, позволяет начать обучение с нуля. Мы используем удобную
+                            адаптацию без сложностей, чтобы вы могли освоить базу за первые 2 недели.</p>
+                    </div>
+                </div>
+    
+                <div class="faq__item" data-aos="fade-up" data-aos-delay="200">
+                    <button class="faq__question">
+                        Действует ли программа в других странах?
+                        <i data-lucide="chevron-down" class="faq__icon"></i>
+                    </button>
+                    <div class="faq__answer">
+                        <p>На данный момент наше предложение активно только в странах ЕС и Великобритании. Платформа уже
+                            доступна в Европе, и мы обеспечиваем поддержку на всех этапах для студентов из этих регионов.
+                        </p>
+                    </div>
+                </div>
+    
+                <div class="faq__item" data-aos="fade-up" data-aos-delay="300">
+                    <button class="faq__question">
+                        Помогаете ли вы с пассивным доходом?
+                        <i data-lucide="chevron-down" class="faq__icon"></i>
+                    </button>
+                    <div class="faq__answer">
+                        <p>Мы обучаем созданию технологий для пассивного дохода и разработке продуктов, которые работают на
+                            вас. Это стратегия роста на базе инноваций, применявшаяся ведущими IT-стартапами Лондона.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="contact" id="contact">
+        <div class="container contact__container">
+            <div class="contact__info" data-aos="fade-right">
+                <h2 class="section-title">Готовы начать?</h2>
+                <p class="section-subtitle">Получить больше информации или бесплатную консультацию по всем вопросам.</p>
+    
+                <div class="contact__details">
+                    <div class="contact__item">
+                        <i data-lucide="check-circle" class="contact__icon"></i>
+                        <p>Экспертная поддержка на всех этапах</p>
+                    </div>
+                    <div class="contact__item">
+                        <i data-lucide="check-circle" class="contact__icon"></i>
+                        <p>Быстрый и лёгкий старт без опыта</p>
+                    </div>
+                </div>
+            </div>
+    
+            <div class="contact__form-wrapper" data-aos="fade-left">
+                <form id="contactForm" class="form">
+                    <div class="form__group">
+                        <input type="text" name="name" class="form__input" placeholder="Ваше имя" required>
+                    </div>
+                    <div class="form__group">
+                        <input type="email" name="email" class="form__input" placeholder="Email" required>
+                    </div>
+                    <div class="form__group">
+                        <input type="tel" id="phoneInput" name="phone" class="form__input"
+                            placeholder="Телефон (только цифры)" required>
+                    </div>
+    
+                    <div class="form__captcha">
+                        <label class="form__label">Сколько будет <span id="captchaQuestion"></span>?</label>
+                        <input type="number" id="captchaAnswer" class="form__input" placeholder="Ответ" required>
+                    </div>
+    
+                    <label class="form__checkbox-label">
+                        <input type="checkbox" required>
+                        <span>Согласен с <a href="./personal-data-policy.php">политикой обработки данных</a></span>
+                    </label>
+    
+                    <button type="submit" class="btn btn--primary form__submit">Запросить доступ</button>
+    
+                    <div id="formMessage" class="form__message"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+    
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__grid">
+            <div class="footer__col">
+                <a href="./#home" class="logo footer__logo">
+                    <span class="logo__icon"></span>
+                    <span class="logo__text">
+                        <?= $domainTitle ?>
+                    </span>
+                </a>
+                <p class="footer__description">
+                    Инновационная технология обучения, которая меняет правила игры в IT-индустрии. Постройте карьеру,
+                    которая работает на вас.
+                </p>
+            </div>
+
+            <div class="footer__col">
+                <h4 class="footer__title">Навигация</h4>
+                <ul class="footer__list">
+                    <li><a href="./#home">Главная</a></li>
+                    <li><a href="./#courses">Направления</a></li>
+                    <li><a href="./#features">Почему мы</a></li>
+                    <li><a href="./#contact">Записаться</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__col">
+                <h4 class="footer__title">Документы</h4>
+                <ul class="footer__list">
+                    <li><a href="./privacy.php">Privacy Policy</a></li>
+                    <li><a href="./cookies.php">Cookie Policy</a></li>
+                    <li><a href="./terms.php">Terms of Service</a></li>
+                    <li><a href="./return.php">Return Policy</a></li>
+                    <li><a href="./disclaimer.php">Disclaimer</a></li>
+                    <li><a href="./contact.php">Contact Us</a></li>
+                    <li><a href="./personal-data-policy.php">Data Policy</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__col">
+                <h4 class="footer__title">Контакты</h4>
+                <ul class="footer__contacts">
+                    <li>
+                        <i data-lucide="phone" class="footer__icon"></i>
+                        <a href="tel:+442074573172">+44 20 7457 3172</a>
+                    </li>
+                    <li>
+                        <i data-lucide="mail" class="footer__icon"></i>
+                        <a href="mailto:hello@<?= $fullDomain ?>">hello@
+                            <?= $fullDomain ?>
+                        </a>
+                    </li>
+                    <li>
+                        <i data-lucide="map-pin" class="footer__icon"></i>
+                        <span>10 York Rd, Bishop's, London SE1 7ND, United Kingdom</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer__bottom container">
+            <p>&copy; 2026
+                <?= $domainTitle ?>. Все права защищены. Программа пассивного дохода и профессионального роста.
+            </p>
+        </div>
+    </footer>
+        <div id="cookiePopup" class="cookie-popup">
+            <div class="cookie-popup__content">
+                <p>Этот сайт использует cookies для улучшения работы. Подробнее — в нашей <a href="./cookies.php">Cookie
+                        политике</a>.</p>
+                <button id="acceptCookies" class="btn btn--primary btn--small">Принять</button>
+            </div>
+        </div>
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/curtainsjs/8.1.5/curtains.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
